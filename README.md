@@ -12,4 +12,7 @@ Ferramentas utlizadas: Arduino Uno, Modulo relé, célula de carga, modulo hx711
 
 https://github.com/user-attachments/assets/cc16e690-0e38-437f-a9b3-98a4a95a8b16
 
+Slides
+[Bebedouro_Inteligente_com_Arduino.pptx](https://github.com/user-attachments/files/24999165/Bebedouro_Inteligente_com_Arduino.pptx)
+
 
