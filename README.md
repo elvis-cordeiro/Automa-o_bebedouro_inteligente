@@ -50,10 +50,13 @@ Projeto de um bebedouro inteligente com balança de precisão que enche automati
 
 No código você encontrará estas constantes que podem ser ajustadas:
 
-```cpp
+
 const float FATOR_CALIBRACAO = 742.38;        // Ajuste conforme sua célula de carga
+
 const float PESO_MINIMO_PARA_ENCHER = 80.0;
+
 const float PESO_CHEIO_200ML = 280.0;         // Peso total quando estiver com ~200ml
+
 const float PESO_VAZIO_ABSOLUTO = 30.0;
 
 
